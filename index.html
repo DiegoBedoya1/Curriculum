@@ -104,6 +104,9 @@
                 <li> <strong> Idiomas: </strong>Español, Inglés</li>
                 <li> <strong> GitHub: </strong>DiegoBedoya1</li>
             </ul>
+        </section>
+
+        <section>
             <h2 class = "subtitle"> Formulario de Contacto</h2>
             <form action = "/enviar" metod = "post">
                 <label for = "nombre"> Nombre: </label>
@@ -129,17 +132,32 @@
                 </fieldset>
 
                 <label for = "habilidades"> Habilidades que deseas destacar: </label>
-                <select id = "habilidades" name = "habilidades[]" multiple size = "3">
-                    <option value = "Python"> Python</option>
-                    <option value = "Java"> Java</option>
-                    <option value = "C"> C</option>
-                    <option value = "SQL"> SQL</option>
-                </select>
+                <fieldset>
+                    <legend>Selecciona tus habilidades:</legend>
+                    <label>
+                    <input type="checkbox" name="habilidades[]" value="Python">
+                    Python
+                    </label>
+                    <label>
+                    <input type="checkbox" name="habilidades[]" value="Java">
+                     Java
+                    </label>
+                    <label>
+                    <input type="checkbox" name="habilidades[]" value="C">
+                    C
+                    </label>
+                    <label>
+                    <input type="checkbox" name="habilidades[]" value="SQL">
+                    SQL
+                    </label>
+                </fieldset>
+
 
                     <label for = "mensaje"> Mensaje: </label>
                     <textarea id = "mensaje" name = "mensaje" rows = "5" required></textarea>
 
                     <button type = "submit">Enviar</button>
+        </section>
             </form>
         </section>
     </main>
